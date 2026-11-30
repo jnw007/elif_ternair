@@ -1,0 +1,5 @@
+elseif en else bepaalt welke code uitgevoerd wordt wnr een if false is
+elseif geeft een nieuwe extra voorwaarde
+else heeft geen voorwaarde en is de code die uitgevoerd wordt wnr if en elseif false zijn
+
+een if statement staat vaak in loops om verschillende codes uit te voeren met wisselende vars tijdens de loop

@@ -1,0 +1,5 @@
+een ternaire vergelijking is een if else statement in 1 zin 
+
+conditie ? expressie_als_waar : expressie_als_onwaar
+
+wordt onleesbaar zodra er meer dan if/else is en als de regellengte lang is
